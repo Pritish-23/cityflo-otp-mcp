@@ -1,0 +1,9 @@
+[project]
+name = "cityflo-otp-mcp"
+version = "0.1.0"
+description = "Auditable on-time performance MCP server for Cityflo's Mumbai North ops export"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
